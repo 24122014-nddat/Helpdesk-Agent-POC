@@ -1,0 +1,77 @@
+[
+  {
+    "order_id": "DH1001",
+    "phone": "0909123456",
+    "customer_name": "Nguyễn Minh Anh",
+    "branch": "Phường Sài Gòn",
+    "items": [
+      {"name": "Phở bò đặc biệt", "qty": 2},
+      {"name": "Trà chanh Hà Nội", "qty": 2}
+    ],
+    "total_vnd": 174000,
+    "status": "delivering",
+    "eta_minutes": 12,
+    "driver_name": "Trần Văn Hùng",
+    "note": "Tài xế đang di chuyển trên đường Nguyễn Huệ"
+  },
+  {
+    "order_id": "DH1002",
+    "phone": "0912345678",
+    "customer_name": "Lê Thảo Vy",
+    "branch": "Phường Chợ Lớn",
+    "items": [
+      {"name": "Bún bò Huế", "qty": 1},
+      {"name": "Gỏi cuốn tôm thịt", "qty": 2},
+      {"name": "Trà cung đình Huế", "qty": 1}
+    ],
+    "total_vnd": 163000,
+    "status": "delivered",
+    "eta_minutes": 0,
+    "driver_name": "Phạm Quốc Bảo",
+    "note": "Đã giao thành công lúc 12:15"
+  },
+  {
+    "order_id": "DH1003",
+    "phone": "0987654321",
+    "customer_name": "Hoàng Gia Huy",
+    "branch": "Phường Thủ Đức",
+    "items": [
+      {"name": "Cơm tấm sườn bì chả", "qty": 2},
+      {"name": "Cà phê sữa đá Sài Gòn", "qty": 1}
+    ],
+    "total_vnd": 153000,
+    "status": "preparing",
+    "eta_minutes": 25,
+    "driver_name": null,
+    "note": "Bếp đang chuẩn bị món, chưa bàn giao tài xế"
+  },
+  {
+    "order_id": "DH1004",
+    "phone": "0933221100",
+    "customer_name": "Đặng Ngọc Mai",
+    "branch": "Phường Sài Gòn",
+    "items": [
+      {"name": "Mì Quảng", "qty": 1},
+      {"name": "Trà tắc xí muội", "qty": 1}
+    ],
+    "total_vnd": 82000,
+    "status": "delayed",
+    "eta_minutes": 20,
+    "driver_name": "Võ Thanh Tùng",
+    "note": "Trễ khoảng 20 phút do mưa lớn khu vực trung tâm"
+  },
+  {
+    "order_id": "DH1005",
+    "phone": "0909123456",
+    "customer_name": "Nguyễn Minh Anh",
+    "branch": "Phường Sài Gòn",
+    "items": [
+      {"name": "Bánh mì heo quay", "qty": 2}
+    ],
+    "total_vnd": 76000,
+    "status": "cancelled",
+    "eta_minutes": 0,
+    "driver_name": null,
+    "note": "Đơn đã hủy theo yêu cầu khách hàng"
+  }
+]

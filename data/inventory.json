@@ -1,0 +1,194 @@
+[
+  {
+    "sku": "PHO-BO-DB",
+    "item_name": "Phở bò đặc biệt",
+    "region": "Miền Bắc",
+    "category": "Món ăn",
+    "price_vnd": 65000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 18,
+      "Phường Chợ Lớn": 10,
+      "Phường Thủ Đức": 0
+    }
+  },
+  {
+    "sku": "BUN-CHA-HN",
+    "item_name": "Bún chả Hà Nội",
+    "region": "Miền Bắc",
+    "category": "Món ăn",
+    "price_vnd": 60000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 12,
+      "Phường Chợ Lớn": 8,
+      "Phường Thủ Đức": 15
+    }
+  },
+  {
+    "sku": "BANH-CUON",
+    "item_name": "Bánh cuốn nóng",
+    "region": "Miền Bắc",
+    "category": "Món ăn",
+    "price_vnd": 45000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 9,
+      "Phường Chợ Lớn": 4,
+      "Phường Thủ Đức": 11
+    }
+  },
+  {
+    "sku": "TRA-CHANH-HN",
+    "item_name": "Trà chanh Hà Nội",
+    "region": "Miền Bắc",
+    "category": "Thức uống",
+    "price_vnd": 22000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 30,
+      "Phường Chợ Lớn": 25,
+      "Phường Thủ Đức": 20
+    }
+  },
+  {
+    "sku": "NUOC-SAU-DA",
+    "item_name": "Nước sấu đá",
+    "region": "Miền Bắc",
+    "category": "Thức uống",
+    "price_vnd": 25000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 14,
+      "Phường Chợ Lớn": 0,
+      "Phường Thủ Đức": 10
+    }
+  },
+  {
+    "sku": "BUN-BO-HUE",
+    "item_name": "Bún bò Huế",
+    "region": "Miền Trung",
+    "category": "Món ăn",
+    "price_vnd": 65000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 3,
+      "Phường Chợ Lớn": 14,
+      "Phường Thủ Đức": 9
+    }
+  },
+  {
+    "sku": "MI-QUANG",
+    "item_name": "Mì Quảng",
+    "region": "Miền Trung",
+    "category": "Món ăn",
+    "price_vnd": 58000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 11,
+      "Phường Chợ Lớn": 7,
+      "Phường Thủ Đức": 4
+    }
+  },
+  {
+    "sku": "BM-HEO-QUAY",
+    "item_name": "Bánh mì heo quay",
+    "region": "Miền Trung",
+    "category": "Món ăn",
+    "price_vnd": 38000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 0,
+      "Phường Chợ Lớn": 16,
+      "Phường Thủ Đức": 12
+    }
+  },
+  {
+    "sku": "TRA-CUNG-DINH",
+    "item_name": "Trà cung đình Huế",
+    "region": "Miền Trung",
+    "category": "Thức uống",
+    "price_vnd": 28000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 15,
+      "Phường Chợ Lớn": 12,
+      "Phường Thủ Đức": 8
+    }
+  },
+  {
+    "sku": "TRA-SAM-DUA",
+    "item_name": "Trà sâm dứa",
+    "region": "Miền Trung",
+    "category": "Thức uống",
+    "price_vnd": 22000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 22,
+      "Phường Chợ Lớn": 18,
+      "Phường Thủ Đức": 14
+    }
+  },
+  {
+    "sku": "COM-TAM-SBC",
+    "item_name": "Cơm tấm sườn bì chả",
+    "region": "Miền Nam",
+    "category": "Món ăn",
+    "price_vnd": 62000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 20,
+      "Phường Chợ Lớn": 15,
+      "Phường Thủ Đức": 17
+    }
+  },
+  {
+    "sku": "BANH-XEO-MT",
+    "item_name": "Bánh xèo miền Tây",
+    "region": "Miền Nam",
+    "category": "Món ăn",
+    "price_vnd": 55000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 8,
+      "Phường Chợ Lớn": 0,
+      "Phường Thủ Đức": 6
+    }
+  },
+  {
+    "sku": "GOI-CUON-TT",
+    "item_name": "Gỏi cuốn tôm thịt",
+    "region": "Miền Nam",
+    "category": "Món ăn",
+    "price_vnd": 35000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 16,
+      "Phường Chợ Lớn": 12,
+      "Phường Thủ Đức": 10
+    }
+  },
+  {
+    "sku": "BUN-THIT-NUONG",
+    "item_name": "Bún thịt nướng",
+    "region": "Miền Nam",
+    "category": "Món ăn",
+    "price_vnd": 55000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 13,
+      "Phường Chợ Lớn": 11,
+      "Phường Thủ Đức": 9
+    }
+  },
+  {
+    "sku": "CAFE-SUA-DA",
+    "item_name": "Cà phê sữa đá Sài Gòn",
+    "region": "Miền Nam",
+    "category": "Thức uống",
+    "price_vnd": 29000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 35,
+      "Phường Chợ Lớn": 28,
+      "Phường Thủ Đức": 24
+    }
+  },
+  {
+    "sku": "TRA-TAC-XM",
+    "item_name": "Trà tắc xí muội",
+    "region": "Miền Nam",
+    "category": "Thức uống",
+    "price_vnd": 24000,
+    "stock_by_branch": {
+      "Phường Sài Gòn": 26,
+      "Phường Chợ Lớn": 20,
+      "Phường Thủ Đức": 5
+    }
+  }
+]
