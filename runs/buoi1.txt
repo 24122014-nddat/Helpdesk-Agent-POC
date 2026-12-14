@@ -1,0 +1,65 @@
+HELPDESK AGENT (POC) - CHUỖI NHÀ HÀNG VỊ VIỆT
+Model: Qwen-27B | Cấu hình: max_steps=6, max_repeats=2
+========================================================================
+
+[Trường hợp 1: Tra cứu trạng thái đơn hàng (chuẩn hóa mã đơn & SĐT)]
+------------------------------------------------------------------------
+Khách hàng : Đơn dh1001 của mình giao tới đâu rồi? SĐT 0909 123 456
+Phân loại  : {'intent': 'track_order', 'order_id': 'DH1001', 'phone': '0909123456'}
+Trạng thái : completed (số bước: 2, chuyển CSKH: False)
+Nhật ký gọi tool:
+  - Bước 1 [lần 1]: lookup_order({"order_id": "DH1001", "phone": "0909123456"}) -> {"found": true, "order": {"order_id": "DH1001", "phone": "0909123456", "customer_name": "Nguyễn Minh Anh", "branch": "Phường Sài Gòn", "items": [{"name": "Phở bò đặc biệt", "qty": 2}, {"name": "Trà chanh Hà Nội", "qty": 2}], "total_vnd": 174000, "status": "delivering", "eta_minutes": 12, "driver_name": "Trần Văn Hùng", "note": "Tài xế đang di chuyển trên đường Nguyễn Huệ"}}
+Phản hồi   : Chào chị Minh Anh! 🍜
+
+Đơn **DH1001** của chị đang được giao rồi ạ:
+
+- **Trạng thái:** Đang giao hàng 🛵
+- **Tài xế:** Trần Văn Hùng
+- **Vị trí hiện tại:** Đang di chuyển trên đường Nguyễn Huệ
+- **Thời gian dự kiến còn lại:** khoảng **12 phút**
+
+Chị vui lòng chuẩn bị sẵn để nhận đơn nhé. Nếu có vấn đề gì, chị cứ nhắn mình hỗ trợ thêm ạ! 😊
+========================================================================
+
+[Trường hợp 2: Kết hợp tra đơn bị trễ và kiểm tra tồn kho món ăn tại chi nhánh]
+------------------------------------------------------------------------
+Khách hàng : Đơn DH1004 của mình sao chưa thấy giao? Tiện kiểm tra giúp chi nhánh Phường Sài Gòn còn Bánh mì heo quay và Bún bò Huế không để mình đặt thêm nhé.
+Phân loại  : {'intent': 'track_order', 'order_id': 'DH1004', 'phone': None}
+Trạng thái : completed (số bước: 2, chuyển CSKH: False)
+Nhật ký gọi tool:
+  - Bước 1 [lần 1]: lookup_order({"order_id": "DH1004"}) -> {"found": true, "order": {"order_id": "DH1004", "phone": "0933221100", "customer_name": "Đặng Ngọc Mai", "branch": "Phường Sài Gòn", "items": [{"name": "Mì Quảng", "qty": 1}, {"name": "Trà tắc xí muội", "qty": 1}], "total_vnd": 82000, "status": "delayed", "eta_minutes": 20, "driver_name": "Võ Thanh Tùng", "note": "Trễ khoảng 20 phút do mưa lớn khu vực trung tâm"}}
+  - Bước 1 [lần 1]: check_inventory({"item_name": "Bánh mì heo quay", "branch": "Phường Sài Gòn"}) -> {"found": true, "count": 1, "items": [{"sku": "BM-HEO-QUAY", "item_name": "Bánh mì heo quay", "region": "Miền Trung", "category": "Món ăn", "price_vnd": 38000, "availability": {"Phường Sài Gòn": {"quantity": 0, "status": "out_of_stock"}}}]}
+  - Bước 1 [lần 1]: check_inventory({"item_name": "Bún bò Huế", "branch": "Phường Sài Gòn"}) -> {"found": true, "count": 1, "items": [{"sku": "BUN-BO-HUE", "item_name": "Bún bò Huế", "region": "Miền Trung", "category": "Món ăn", "price_vnd": 65000, "availability": {"Phường Sài Gòn": {"quantity": 3, "status": "low_stock"}}}]}
+Phản hồi   : Chào chị Mai, em đã kiểm tra giúp chị ạ:
+
+**📦 Đơn DH1004 (Mì Quảng + Trà tắc xí muội – 82.000đ)**
+- Trạng thái: **Đang giao, trễ hẹn**
+- Lý do: Mưa lớn khu vực trung tâm
+- Thời gian dự kiến còn lại: **khoảng 20 phút**
+- Nhân viên giao hàng: Anh Võ Thanh Tùng
+
+Em xin lỗi vì sự chậm trễ này, mong chị thông cảm!
+
+**🍽️ Tồn kho tại chi nhánh Phường Sài Gòn:**
+- **Bánh mì heo quay** (38.000đ): ❌ **Hết hàng** trong ngày
+- **Bún bò Huế** (65.000đ): ✅ Còn **3 suất** (số lượng ít, chị nên đặt sớm nhé)
+
+Chị có muốn em hỗ trợ đặt thêm Bún bò Huế không ạ?
+========================================================================
+
+[Trường hợp 3: Khiếu nại chất lượng / thiếu món cần hoàn tiền (chuyển CSKH)]
+------------------------------------------------------------------------
+Khách hàng : Đơn DH1002 lúc trưa giao bị thiếu 1 phần Gỏi cuốn tôm thịt và nước dùng Bún bò Huế bị nguội, cho mình đổi món hoặc hoàn tiền nhé.
+Phân loại  : {'intent': 'complaint_refund', 'order_id': 'DH1002', 'phone': None}
+Trạng thái : completed (số bước: 2, chuyển CSKH: True)
+Nhật ký gọi tool:
+  - Bước 1 [lần 1]: lookup_order({"order_id": "DH1002"}) -> {"found": true, "order": {"order_id": "DH1002", "phone": "0912345678", "customer_name": "Lê Thảo Vy", "branch": "Phường Chợ Lớn", "items": [{"name": "Bún bò Huế", "qty": 1}, {"name": "Gỏi cuốn tôm thịt", "qty": 2}, {"name": "Trà cung đình Huế", "qty": 1}], "total_vnd": 163000, "status": "delivered", "eta_minutes": 0, "driver_name": "Phạm Quốc Bảo", "note": "Đã giao thành công lúc 12:15"}}
+Phản hồi   : Chào chị Vy, em đã kiểm tra đơn **DH1002** (chi nhánh Phường Chợ Lớn, tổng 163.000đ, đã giao lúc 12:15) và ghi nhận phản hồi của chị:
+
+- Thiếu 1 phần **Gỏi cuốn tôm thịt** (đơn ghi 2 phần).
+- **Bún bò Huế** bị nguội khi nhận.
+
+Em rất xin lỗi vì trải nghiệm không trọn vẹn này. Về việc **đổi món hoặc hoàn tiền**, em sẽ chuyển ngay thông tin đến nhân viên CSKH trực tiếp để liên hệ lại chị trong thời gian sớm nhất, hỗ trợ xử lý theo chính sách của Vị Việt.
+
+Chị vui lòng giữ lại số điện thoại **0912345678** để nhân viên dễ dàng liên hệ nhé. Cảm ơn chị đã phản hồi và mong được phục vụ chị tốt hơn trong lần tới! 🙏
+========================================================================
